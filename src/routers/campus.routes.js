@@ -5,6 +5,6 @@ const router = express.Router();
 
 router.get(["/about", "/info"], getCampusInfo);
 router.get("/search", searchCampuses);
-router.get("/:id", getCampusById);
+router.get("/id/:id", getCampusById);
 
 export default router;
